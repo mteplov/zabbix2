@@ -142,10 +142,5 @@ sudo tail -f /var/log/zabbix/zabbix_agentd.log
 3. Задание оформлено в шаблоне с решением и опубликовано на GitHub
 
 
-```yaml
-
-```
-
-
 
 
